@@ -40,7 +40,7 @@ This repository serves as a comprehensive portfolio piece, demonstrating skills 
 
 ## **Project Status**
 
-The project is currently in the simulation phase. The robot can be spawned in a Gazebo world, controlled via keyboard commands, and visualized in RViz2. The camera sensor is functional and provides a live video feed.
+The project is currently completed and the hardware repo can be found here https://github.com/sabhack/sabby_robby_hardware. The robot can be spawned in a Gazebo world, controlled via keyboard commands, and visualized in RViz2. The camera sensor is functional and provides a live video feed.
 
 ## **Getting Started**
 
