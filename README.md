@@ -62,7 +62,7 @@ The project is currently in the simulation phase. The robot can be spawned in a 
 
 2. **Clone the Repository:**  
    cd src  
-   git clone \[https://github.com/sabhack/sabby\_robby.git\](https://github.com/sabhack/sabby\_robby.git)
+   git clone https://github.com/sabhack/sabby_robby.git
 
 3. **Install Dependencies:**  
    cd \~/ros2\_ws  
